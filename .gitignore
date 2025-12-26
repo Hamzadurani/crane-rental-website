@@ -1,0 +1,109 @@
+# WordPress Core Files (usually excluded, but keeping for simplicity)
+# Uncomment if you want to exclude WordPress core
+# /wp-admin/
+# /wp-includes/
+# /wp-*.php
+# /xmlrpc.php
+# /license.txt
+# /readme.html
+
+# wp-config.php - Contains sensitive database credentials
+wp-config.php
+
+# wp-config-sample.php and example files are OK to commit
+!wp-config-sample.php
+!wp-config.example.php
+
+# Uploads directory - User uploaded media files
+wp-content/uploads/
+
+# Upgrade directory - Temporary files during WordPress updates
+wp-content/upgrade/
+
+# Cache and temporary files
+wp-content/cache/
+wp-content/backups/
+wp-content/backup-db/
+wp-content/advanced-cache.php
+wp-content/wp-cache-config.php
+
+# Debug log
+wp-content/debug.log
+
+# Node modules (if using npm/node)
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Composer dependencies (if using composer)
+/vendor/
+
+# Environment and IDE files
+.env
+.env.local
+.env.*.local
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Database files
+*.sql
+*.sql.gz
+*.sqlite
+*.db
+
+# Backup files
+*.backup
+*.bak
+*.old
+*.orig
+*.tmp
+
+# Log files
+*.log
+error_log
+access_log
+
+# Package files
+*.zip
+*.tar
+*.tar.gz
+*.rar
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# PHP files
+*.php~
+.htaccess.backup
+
+# WordPress specific
+wp-content/object-cache.php
+wp-content/db.php
+
+# Local development
+.local/
+local-config.php
+
+# Exclude sensitive plugin/theme files
+wp-content/plugins/hello.php
+wp-content/plugins/akismet/
+
+# Keep custom themes and plugins (commented out - include them)
+# wp-content/themes/twenty*/
+# wp-content/plugins/
+
+# Keep our custom child theme
+!wp-content/themes/astra-child/
+
